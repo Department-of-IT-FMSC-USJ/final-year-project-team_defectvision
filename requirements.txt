@@ -1,0 +1,12 @@
+streamlit
+opencv-python
+numpy
+pandas
+scikit-image
+scikit-learn
+joblib
+matplotlib
+seaborn
+openpyxl
+Pillow
+PyMuPDF
